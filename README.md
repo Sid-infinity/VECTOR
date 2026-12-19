@@ -3,6 +3,19 @@
 
 VECTOR is a browser-based workbench for exploring mechanics through equations, numerical models, and interactive plots.
 
+## 🚀 Live Demo
+
+**[Launch VECTOR](https://vector-9itc.onrender.com/)**
+
+Explore interactive computational physics experiments directly in your browser.
+
+## 🔬 Technologies
+
+- Python
+- FastAPI
+- JavaScript
+- HTML & CSS
+- Chart.js
 ## Experiments
 - **Projectile motion:** trajectory, range, maximum height, and flight time.
 - **Uniform circular motion:** angular speed, period, centripetal acceleration, and force.
