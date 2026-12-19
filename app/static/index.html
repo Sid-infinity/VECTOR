@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><meta name="description" content="VECTOR — interactive computational physics laboratory.">
+<title>VECTOR | Physics Laboratory</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">V</span><span>VECTOR <small>/ PHYSICS LAB</small></span></a><div class="status"><i></i> ENGINE ONLINE <span>v0.1.0</span></div></header>
+<main class="shell">
+<section class="hero"><div class="eyebrow">COMPUTATIONAL MECHANICS / 001</div><h1>Understand the laws.<br><em>Explore the motion.</em></h1><p>A physics workbench for turning equations into experiments. Change initial conditions, run the model, and inspect the result.</p></section>
+<nav class="tabs" aria-label="Experiments"><button class="tab active" data-mode="projectile">01 / Projectile</button><button class="tab" data-mode="circular">02 / Circular motion</button><button class="tab" data-mode="collision">03 / Collision</button><button class="tab" data-mode="orbit">04 / Orbit</button></nav>
+<section class="workspace"><aside class="panel controls"><div class="panel-heading"><b>INITIAL CONDITIONS</b><small>INPUT / SI</small></div><div id="controls"></div><button id="run" class="run-button">RUN SIMULATION ↗</button><p class="hint">Models are idealised. Review assumptions before interpreting results.</p></aside>
+<section class="results"><div class="panel chart-panel"><div class="panel-heading"><b id="chart-title">TRAJECTORY</b><small>MODEL OUTPUT</small></div><div class="chart-wrap"><canvas id="plot" aria-label="Simulation plot"></canvas></div></div><div class="metric-grid" id="metrics"><div class="metric"><span>STATUS</span><strong>READY</strong><small>Awaiting input</small></div></div><div class="panel note-panel"><small class="eyebrow">MODEL NOTE</small><p id="model-note">Select an experiment and run the simulation.</p></div><p id="error" class="error" role="alert"></p></section></section>
+<footer><span>VECTOR / OPEN PHYSICS WORKBENCH</span><span>BUILT FOR CURIOSITY, VERIFIED BY EQUATIONS.</span></footer>
+</main><script src="/static/app.js"></script>
+</body></html>
